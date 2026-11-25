@@ -6,6 +6,10 @@ I’m a Lead Backend Engineer at Hubtel and founder-engineer at Serendepify. I b
 
 [Portfolio](https://precisionxyz.serendepify.com/) · [Research](https://precisionxyz.serendepify.com/#/research) · [Writing](https://precisionxyz.serendepify.com/#/articles) · [LinkedIn](https://www.linkedin.com/in/edward-twumasi/)
 
+## Open-source contributions
+
+- **OpenTelemetry .NET (CNCF)** — [Merged PR #8188](https://github.com/open-telemetry/opentelemetry-dotnet/pull/8188): migrated eight lightweight CI jobs across six workflows to `ubuntu-slim`, using controlled runner comparisons and fork-only automation tests to validate compatibility and identify tooling limitations.
+
 ## Current systems work
 
 | Project | The engineering problem | Explore |
