@@ -1,6 +1,6 @@
 # Edward Twumasi
 
-**Distributed systems · Agent infrastructure · Applied AI**
+**Distributed systems · Agent infrastructure · Applied AI · [OpenTelemetry .NET contributor](https://github.com/open-telemetry/opentelemetry-dotnet/pull/8188)**
 
 I’m a Lead Backend Engineer at Hubtel and founder-engineer at Serendepify. I build stateful backend systems, agent infrastructure, and low-resource-language AI, with a bias toward the parts that fail in production: orchestration, concurrency, identity, deployment, evaluation, observability, and recovery.
 
@@ -8,7 +8,9 @@ I’m a Lead Backend Engineer at Hubtel and founder-engineer at Serendepify. I b
 
 ## Open-source contributions
 
-- **OpenTelemetry .NET (CNCF)** — [Merged PR #8188](https://github.com/open-telemetry/opentelemetry-dotnet/pull/8188): migrated eight lightweight CI jobs across six workflows to `ubuntu-slim`, using controlled runner comparisons and fork-only automation tests to validate compatibility and identify tooling limitations.
+[![OpenTelemetry .NET contributor. Merged PR #8188 moved eight CI jobs across six workflows to ubuntu-slim.](assets/opentelemetry-dotnet-contribution.svg)](https://github.com/open-telemetry/opentelemetry-dotnet/pull/8188)
+
+I compared GitHub Actions runners for linting, repository automation, and the final CI status check. All 12 jobs passed in the [runner comparison](https://github.com/teckedd-code2save/opentelemetry-dotnet/actions/runs/45572794719). PowerShell unit tests stayed on the standard runner because they need the .NET CLI.
 
 ## Current systems work
 
