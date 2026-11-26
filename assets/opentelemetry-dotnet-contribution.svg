@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="144" viewBox="0 0 850 144" role="img" aria-labelledby="title desc">
+  <title id="title">OpenTelemetry .NET contributor</title>
+  <desc id="desc">Merged pull request 8188 moved eight CI jobs across six workflows to ubuntu-slim.</desc>
+  <rect width="850" height="144" rx="12" fill="#172039"/>
+  <g fill="none" stroke="#c1a5ff" stroke-width="4" stroke-linecap="round">
+    <path d="M48 48v49m0-43c0 19 28 13 28 34"/>
+    <circle cx="48" cy="44" r="7" fill="#172039"/><circle cx="48" cy="100" r="7" fill="#172039"/><circle cx="76" cy="93" r="7" fill="#172039"/>
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <text x="110" y="42" fill="#d0baff" font-weight="650" font-size="17">Merged PR #8188</text>
+    <text x="108" y="84" fill="#fff" font-weight="700" font-size="34">OpenTelemetry .NET contributor</text>
+    <text x="110" y="117" fill="#ccd6ea" font-size="20">Moved 8 CI jobs across 6 workflows to ubuntu-slim</text>
+  </g>
+</svg>
