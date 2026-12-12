@@ -67,7 +67,7 @@ Gift Dumedah, Noah N-Yajasan Binche, George M. Bob-Milliar, Seidu Iddrisu, **Edw
 
 **Backend & distributed systems** &nbsp; C# / .NET · Kafka · PostgreSQL · Redis · Akka.NET · Temporal
 
-**Infrastructure & developer tools** &nbsp; Linux · Docker · Kubernetes · Terraform · CI/CD · MCP · Observability
+**Infrastructure & developer tools** &nbsp; Linux · Docker · Kubernetes · Terraform · GitHub Actions · Azure DevOps · OpenTelemetry · MCP
 
 **Applied AI** &nbsp; Python · PyTorch · Whisper · LoRA · Semantic retrieval · Model evaluation
 
