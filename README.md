@@ -41,14 +41,27 @@ Merged [PR #8188](https://github.com/open-telemetry/opentelemetry-dotnet/pull/81
 | **[Shipd](https://github.com/teckedd-code2save/shipd)** | Repository-aware deployment planning, platform recommendations and infrastructure readiness. |
 | **[Convoy](https://github.com/teckedd-code2save/convoy)** | MCP-enabled deployment agent with rehearsals, approval gates and rollback workflows. |
 | **[RentAWeekend](https://rentmyweekend.serendepify.com)** | Agent-assisted real-world arrangements with durable workflows and human approval. |
-| **[Backend as Natural Language](https://precisionxyz.serendepify.com/#/projects)** | Research runtime for translating controlled language into typed, executable backend plans. |
 | **[Treck Traffic](https://github.com/teckedd-code2save/Treck_Traffic)** | GIS and journey-time data collection for transport accessibility research. |
 
 ## Research & publications
 
-**Ghanaian language AI** · Building and evaluating Twi speech and language models, with particular attention to meaning preservation, multi-turn conversation and English-language retention. [Research repository](https://github.com/teckedd-code2save/ghana-health-ai) · [Hugging Face](https://huggingface.co/teckedd)
+### Research projects
 
-**Geospatial research** · Co-authored a peer-reviewed study in *African Geographical Review* (2022) on polling-station geocoding and accessibility in Ghana. [Read the paper ↗](https://doi.org/10.1080/19376812.2022.2076134)
+| Project | Research focus |
+| :--- | :--- |
+| **[Ghana Health AI](https://github.com/teckedd-code2save/ghana-health-ai)** | Low-resource Twi/Akan speech recognition, semantic understanding and conversational models. [Models & evaluations](https://huggingface.co/teckedd) |
+| **[Intent Engine](https://github.com/teckedd-code2save/IntentEngine)** | Human-computer interaction and cognitive AI: preserving user intent across digital interactions, detecting attentional drift and exploring neural intent decoding. |
+| **[Backend as Natural Language (BNL)](https://precisionxyz.serendepify.com/#/projects)** | Programming languages and systems research: typed controlled-language declarations, deterministic execution and capability-based authorization in a Rust compiler and runtime. |
+
+### Peer-reviewed publication
+
+**[The case of electoral polling station data for geocoding in facilitating accessibility to social, economic and cultural opportunities in Ghana](https://www.tandfonline.com/doi/full/10.1080/19376812.2022.2076134)**
+
+Gift Dumedah, Noah N-Yajasan Binche, George M. Bob-Milliar, Seidu Iddrisu, **Edward Kwabena Twumasi**, and Jephthah Agyenim Boateng.
+
+*African Geographical Review*, 42(5), 560–573 (2023). First published online in 2022.
+
+[Publisher ↗](https://www.tandfonline.com/doi/full/10.1080/19376812.2022.2076134) · [DOI ↗](https://doi.org/10.1080/19376812.2022.2076134)
 
 ## Engineering
 
