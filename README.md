@@ -33,16 +33,6 @@ Merged [PR #8188](https://github.com/open-telemetry/opentelemetry-dotnet/pull/81
 </tr>
 </table>
 
-### More projects
-
-| Project | What it does |
-| :--- | :--- |
-| **[Unstressed](https://github.com/teckedd-code2save/unstressed)** | Context-aware AI for discovering places and planning outings. [Try it ↗](https://unstressed.serendepify.com/) |
-| **[Shipd](https://github.com/teckedd-code2save/shipd)** | Repository-aware deployment planning, platform recommendations and infrastructure readiness. |
-| **[Convoy](https://github.com/teckedd-code2save/convoy)** | MCP-enabled deployment agent with rehearsals, approval gates and rollback workflows. |
-| **[RentAWeekend](https://rentmyweekend.serendepify.com)** | Agent-assisted real-world arrangements with durable workflows and human approval. |
-| **[Treck Traffic](https://github.com/teckedd-code2save/Treck_Traffic)** | GIS and journey-time data collection for transport accessibility research. |
-
 ## Research & publications
 
 ### Research projects
@@ -62,6 +52,16 @@ Gift Dumedah, Noah N-Yajasan Binche, George M. Bob-Milliar, Seidu Iddrisu, **Edw
 *African Geographical Review*, 42(5), 560–573 (2023). First published online in 2022.
 
 [Publisher ↗](https://www.tandfonline.com/doi/full/10.1080/19376812.2022.2076134) · [DOI ↗](https://doi.org/10.1080/19376812.2022.2076134)
+
+## More projects
+
+| Project | What it does |
+| :--- | :--- |
+| **[Unstressed](https://github.com/teckedd-code2save/unstressed)** | Context-aware AI for discovering places and planning outings. [Try it ↗](https://unstressed.serendepify.com/) |
+| **[Shipd](https://github.com/teckedd-code2save/shipd)** | Repository-aware deployment planning, platform recommendations and infrastructure readiness. |
+| **[Convoy](https://github.com/teckedd-code2save/convoy)** | MCP-enabled deployment agent with rehearsals, approval gates and rollback workflows. |
+| **[RentAWeekend](https://rentmyweekend.serendepify.com)** | Agent-assisted real-world arrangements with durable workflows and human approval. |
+| **[Treck Traffic](https://github.com/teckedd-code2save/Treck_Traffic)** | GIS and journey-time data collection for transport accessibility research. |
 
 ## Engineering
 
