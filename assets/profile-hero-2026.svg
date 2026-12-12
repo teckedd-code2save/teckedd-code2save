@@ -3,9 +3,9 @@
 <rect x="1" y="1" width="958" height="218" rx="8" fill="#151719" stroke="#45484c"/>
 <path d="M1 35H959" stroke="#45484c"/><g fill="#777b80"><circle cx="20" cy="18" r="3"/><circle cx="32" cy="18" r="3"/><circle cx="44" cy="18" r="3"/></g>
 <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace"><text x="66" y="22" fill="#a4a8ad" font-size="12">~/teckedd-code2save</text>
-<text x="28" y="66" fill="#a4a8ad" font-size="14">01 / SOFTWARE ENGINEER + RESEARCHER</text>
+<text x="28" y="66" fill="#a4a8ad" font-size="14">01 / Software engineer + researcher</text>
 <text x="27" y="117" fill="#f0f0f0" font-size="36" font-weight="700" letter-spacing="-1">Edward Kwabena Twumasi</text>
 <text x="28" y="150" fill="#d0d2d4" font-size="17">Distributed systems / Agent infrastructure / Applied AI</text>
-<text x="28" y="191" fill="#a4a8ad" font-size="13">ACCRA, GHANA</text><text x="932" y="191" text-anchor="end" fill="#a4a8ad" font-size="13">SERENDEPIFY</text></g>
+<text x="28" y="191" fill="#a4a8ad" font-size="13">Accra, Ghana</text><text x="932" y="191" text-anchor="end" fill="#a4a8ad" font-size="13">Serendepify</text></g>
 <path d="M28 168H932" stroke="#45484c"/>
 </svg>
