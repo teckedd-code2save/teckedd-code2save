@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="245" viewBox="0 0 960 245" role="img" aria-labelledby="t d">
-<title id="t">Edward Kwabena Twumasi</title><desc id="d">Software engineer, building reliable systems for people and AI.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b24"/><stop offset="1" stop-color="#112f31"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#b9e8d6" stroke-opacity=".07"/></pattern></defs>
-<rect x="1" y="1" width="958" height="243" rx="18" fill="url(#bg)" stroke="#36534d"/>
-<rect x="620" y="2" width="338" height="241" rx="17" fill="url(#grid)"/>
-<g fill="none" stroke="#73d9b1" stroke-width="1.6"><path d="M728 31L881 58 924 153 804 213 684 157Z" opacity=".45"/><path d="M728 31L804 213M881 58L684 157M924 153L728 31M684 157L924 153" opacity=".19"/><circle cx="804" cy="121" r="58" opacity=".34"/><path d="M804 63L854 92V150L804 179 754 150V92Z"/><path d="M754 92L804 121 854 92M804 121V179"/></g>
-<g fill="#a6f3ce"><circle cx="728" cy="31" r="4"/><circle cx="881" cy="58" r="4"/><circle cx="924" cy="153" r="4"/><circle cx="804" cy="213" r="4"/><circle cx="684" cy="157" r="4"/><circle cx="804" cy="121" r="5"/></g>
-<g font-family="Arial,Helvetica,sans-serif"><text x="36" y="46" font-size="14" font-weight="700" letter-spacing="2" fill="#a6f3ce">SOFTWARE ENGINEER / BUILDER / RESEARCHER</text>
-<text x="32" y="103" font-size="48" font-weight="700" letter-spacing="-1.8" fill="#f1f8f5">Edward Kwabena</text><text x="32" y="154" font-size="48" font-weight="700" letter-spacing="-1.8" fill="#f1f8f5">Twumasi.</text><text x="36" y="190" font-size="19" fill="#c6d8d4">Building reliable systems for people and AI.</text><text x="36" y="219" font-size="13" fill="#a6c1bb">ACCRA, GHANA  /  SERENDEPIFY</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="t d">
+<title id="t">Edward Kwabena Twumasi</title><desc id="d">Software engineer and researcher. Distributed systems, agent infrastructure, applied AI.</desc>
+<rect x="1" y="1" width="958" height="218" rx="8" fill="#151719" stroke="#45484c"/>
+<path d="M1 35H959" stroke="#45484c"/><g fill="#777b80"><circle cx="20" cy="18" r="3"/><circle cx="32" cy="18" r="3"/><circle cx="44" cy="18" r="3"/></g>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace"><text x="66" y="22" fill="#a4a8ad" font-size="12">~/teckedd-code2save</text>
+<text x="28" y="66" fill="#a4a8ad" font-size="14">01 / SOFTWARE ENGINEER + RESEARCHER</text>
+<text x="27" y="117" fill="#f0f0f0" font-size="36" font-weight="700" letter-spacing="-1">Edward Kwabena Twumasi</text>
+<text x="28" y="150" fill="#d0d2d4" font-size="17">Distributed systems / Agent infrastructure / Applied AI</text>
+<text x="28" y="191" fill="#a4a8ad" font-size="13">ACCRA, GHANA</text><text x="932" y="191" text-anchor="end" fill="#a4a8ad" font-size="13">SERENDEPIFY</text></g>
+<path d="M28 168H932" stroke="#45484c"/>
+</svg>
