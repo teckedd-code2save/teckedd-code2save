@@ -54,7 +54,7 @@ Merged [PR #8188](https://github.com/open-telemetry/opentelemetry-dotnet/pull/81
 
 **Backend & distributed systems** &nbsp; C# / .NET · Kafka · PostgreSQL · Redis · Akka.NET · Temporal
 
-**Infrastructure & developer tools** &nbsp; Linux · Docker · CI/CD · MCP · Observability
+**Infrastructure & developer tools** &nbsp; Linux · Docker · Kubernetes · Terraform · CI/CD · MCP · Observability
 
 **Applied AI** &nbsp; Python · PyTorch · Whisper · LoRA · Semantic retrieval · Model evaluation
 
